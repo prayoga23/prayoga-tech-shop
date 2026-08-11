@@ -220,7 +220,6 @@ export default function Welcome({ auth, products = [], categories = [], selected
             description: "Aplikasi navigasi AR untuk membantu pengguna menemukan rute haji dengan mudah.",
             tech: ["Flutter", "AR Navigation"],
             image: "/image/Frame-3.png",
-            link: "https://www.youtube.com/watch?v=4Xr4ZwzXSCA&t=263s"
         },
         {
             title: "Website Aplikasi Poin Pelanggaran Siswa SMKN 2 Kota Mojokerto",
