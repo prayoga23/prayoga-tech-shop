@@ -738,7 +738,7 @@ export default function Welcome({ auth, products = [], categories = [], selected
                                     onClick={() => setVisibleShowcaseCount(prev => Math.min(prev + 3, portfolioShowcase.length))}
                                     className="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white font-extrabold rounded-xl text-xs shadow-sm transition-all hover:scale-105 flex items-center gap-2"
                                 >
-                                    <span>Tampilkan Lebih Banyak (+3 Proyek)</span>
+                                    <span>Tampilkan Lebih Banyak</span>
                                     <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M19 9l-7 7-7-7" />
                                     </svg>
