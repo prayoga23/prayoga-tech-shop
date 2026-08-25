@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Head, Link, router } from '@inertiajs/react';
 import BuyerLayout from '@/Layouts/BuyerLayout';
+import TestimoniSection from '@/Components/TestimoniSection';
 
 export default function Welcome({ auth, products = [], categories = [], selectedCategory, search, settings, banners = [] }) {
     const [wishlist, setWishlist] = useState([]);
@@ -209,17 +210,23 @@ export default function Welcome({ auth, products = [], categories = [], selected
         {
             title: "Redesign Website Pondok Pesantren Al-Amin",
             type: "Figma Prototype",
-            description: "Redesain website resmi dengan konsep modern dan user-friendly.",
-            tech: ["Figma", "UI/UX"],
-            image: "/image/Website Ponpes Al - Amin.png",
-            link: "https://www.figma.com/design/PxRkNMCE1OwiSgvdn2hVMN/Website-Pondok-Pesantren-Al---Amin--Copy-?node-id=2215-2&t=NJSyAz03mmCEj4Eo-1"
+            description: "Desain UI/UX aplikasi AI untuk mencocokkan talenta digital Indonesia dengan pasar kerja global.",
+            tech: ["Figma", "UI/UX Design"],
+            image: "/image/Frame-5.png"
         },
         {
             title: "AHES Maps - AR Navigation Mobile",
             type: "Android App (Flutter)",
             description: "Aplikasi navigasi AR untuk membantu pengguna menemukan rute haji dengan mudah.",
             tech: ["Flutter", "AR Navigation"],
-            image: "/image/Frame-3.png",
+            image: "/image/Frame-3.png"
+        },
+        {
+            title: "Aplikasi E-Commerce & Marketplace Mobile",
+            type: "Android & iOS App",
+            description: "Aplikasi Android/iOS belanja online dengan checkout otomatis, dompet digital, dan pelacakan kurir.",
+            tech: ["Flutter", "Payment Gateway"],
+            image: "/image/Frame-7.png"
         },
         {
             title: "Website Aplikasi Poin Pelanggaran Siswa SMKN 2 Kota Mojokerto",
@@ -760,6 +767,9 @@ export default function Welcome({ auth, products = [], categories = [], selected
                         </div>
                     </div>
                 </section>
+
+                {/* TESTIMONI FOTO KLIEN */}
+                <TestimoniSection whatsappNumber={whatsappNumber} />
 
                 {/* 7. WORKFLOW / STEP-BY-STEP PEMESANAN */}
                 <section className="py-16 px-4 md:px-8 max-w-7xl mx-auto">

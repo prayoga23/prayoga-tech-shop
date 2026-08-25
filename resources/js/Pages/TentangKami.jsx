@@ -1,6 +1,7 @@
 import React from 'react';
 import { Head } from '@inertiajs/react';
 import BuyerLayout from '@/Layouts/BuyerLayout';
+import TestimoniSection from '@/Components/TestimoniSection';
 
 export default function TentangKami() {
     return (
@@ -8,7 +9,7 @@ export default function TentangKami() {
             <Head title="Tentang Kami - Prayoga Tech Software House" />
 
             <div className="bg-slate-50 text-slate-900 min-h-screen py-12 px-4 md:px-8">
-                <div className="max-w-4xl mx-auto space-y-10">
+                <div className="max-w-7xl mx-auto space-y-10">
                     
                     <div className="text-center space-y-3">
                         <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold border border-indigo-200">
@@ -20,7 +21,7 @@ export default function TentangKami() {
                         </p>
                     </div>
 
-                    <div className="bg-white border border-slate-200 rounded-3xl p-8 space-y-6 shadow-sm leading-relaxed text-xs sm:text-sm text-slate-700">
+                    <div className="max-w-4xl mx-auto bg-white border border-slate-200 rounded-3xl p-8 space-y-6 shadow-sm leading-relaxed text-xs sm:text-sm text-slate-700">
                         <p>
                             <strong className="text-slate-900 font-extrabold">Prayoga Tech</strong> adalah Software House & Developer Studio independen yang berdedikasi membantu perusahaan, UMKM, instansi pendidikan, dan wirausahawan dalam membangun infrastruktur teknologi informasi berkinerja tinggi.
                         </p>
@@ -45,8 +46,12 @@ export default function TentangKami() {
                         </div>
                     </div>
 
+                    {/* Testimoni Section */}
+                    <TestimoniSection />
+
                 </div>
             </div>
         </BuyerLayout>
     );
 }
+
