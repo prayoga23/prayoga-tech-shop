@@ -278,13 +278,13 @@ export default function JasaPembuatan() {
                     </div>
 
                     {/* Projects Grid */}
-                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
                         {filteredProjects.map((project, idx) => (
                             <div
                                 key={idx}
-                                className="rounded-3xl bg-white border border-slate-200 overflow-hidden flex flex-col hover:border-indigo-400 transition-all hover:-translate-y-1 group shadow-sm hover:shadow-md"
+                                className="rounded-2xl bg-white border border-slate-200 overflow-hidden flex flex-col hover:border-indigo-400 transition-all hover:-translate-y-1 group shadow-2xs hover:shadow-md"
                             >
-                                <div className="h-52 bg-slate-100 overflow-hidden relative">
+                                <div className="h-44 bg-slate-100 overflow-hidden relative">
                                     <img
                                         src={project.image}
                                         alt={project.title}
@@ -293,25 +293,25 @@ export default function JasaPembuatan() {
                                             e.target.src = 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80';
                                         }}
                                     />
-                                    <div className="absolute top-3 left-3 bg-white/90 backdrop-blur-md border border-slate-200 text-indigo-700 text-[10px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider shadow-xs">
+                                    <div className="absolute top-2.5 left-2.5 bg-white/90 backdrop-blur-md border border-slate-200 text-indigo-700 text-[9px] font-black px-2.5 py-0.5 rounded-full uppercase tracking-wider shadow-2xs">
                                         {project.category}
                                     </div>
                                 </div>
 
-                                <div className="p-6 space-y-4 flex-1 flex flex-col justify-between">
-                                    <div className="space-y-2">
-                                        <h3 className="text-base font-extrabold text-slate-900 group-hover:text-indigo-600 transition-colors">
+                                <div className="p-4.5 space-y-3 flex-1 flex flex-col justify-between">
+                                    <div className="space-y-1.5">
+                                        <h3 className="text-xs sm:text-sm font-extrabold text-slate-900 group-hover:text-indigo-600 transition-colors line-clamp-1">
                                             {project.title}
                                         </h3>
-                                        <p className="text-xs text-slate-600 leading-relaxed font-normal">
+                                        <p className="text-[11px] text-slate-600 leading-relaxed font-normal line-clamp-2">
                                             {project.description}
                                         </p>
                                     </div>
 
-                                    <div className="space-y-3 pt-3 border-t border-slate-100">
-                                        <div className="flex flex-wrap gap-1.5">
+                                    <div className="space-y-2.5 pt-2.5 border-t border-slate-100">
+                                        <div className="flex flex-wrap gap-1">
                                             {project.tags.map((tag, tIdx) => (
-                                                <span key={tIdx} className="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-slate-100 border border-slate-200 text-slate-700 font-medium">
+                                                <span key={tIdx} className="text-[9px] font-mono px-2 py-0.5 rounded bg-slate-100 border border-slate-200 text-slate-600 font-medium">
                                                     {tag}
                                                 </span>
                                             ))}
