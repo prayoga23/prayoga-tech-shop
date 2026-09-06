@@ -73,6 +73,31 @@ export default function Welcome({ auth, products = [], categories = [], selected
     // Static Portfolios for Showcase
     const portfolioShowcase = [
         {
+            title: "Website Universitas Institut Agama Islam Darul Falah Bondowoso",
+            description: "Website profil resmi dan Sistem Manajemen Konten (CMS) untuk Universitas Institut Agama Islam Darul Falah Bondowoso.",
+            image: "/image/website_sekolah/oke.gif",
+            link: "https://indafa.my.id/",
+            tech: ["Laravel", "PHP", "CMS", "Bootstrap"],
+            type: "Website & CMS",
+        },
+        {
+            title: "Aplikasi LMS SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon)",
+            description: "Aplikasi Learning Management System (LMS) untuk SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon) dengan fitur manajemen pembelajaran, materi, tugas, dan sistem akun siswa.",
+            image: "/image/website_sekolah/Aplikasi LMS SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon).gif",
+            link: "https://lmssmaalfurqon.my.id/login",
+            demoLink: "https://website-lms-sma-al-furqon-for-demo-three.vercel.app/",
+            tech: ["React.JS", "Next.JS", "Firebase Cloud Messaging", "Database Neon Tech"],
+            type: "Web & Mobile App",
+        },
+        {
+            title: "Website SMA Al - Furqon Driyorejo",
+            description: "Website profil resmi SMA Al - Furqon Driyorejo dengan informasi sekolah, program pendidikan, berita, dan galeri kegiatan sekolah.",
+            image: "/image/website_sekolah/Website SMA Al - Furqon Driyorejo.gif",
+            link: "https://smaalfurqondriyorejo.sch.id/",
+            tech: ["React Js", "Next Js", "Database Neon Tech"],
+            type: "Website Sekolah",
+        },
+        {
             title: "Executive Sales Dashboard Visualization - Angular 18",
             type: "Dashboard Analytics",
             description: "Dashboard visualisasi penjualan interaktif real-time dengan chart responsif (Line Chart, Doughnut Chart, Bar Chart), statistik transaksi, dan manajemen data menggunakan Angular 18.",
@@ -119,13 +144,6 @@ export default function Welcome({ auth, products = [], categories = [], selected
             tech: ["Next.js", "React.js", "Tailwind CSS"],
             image: "/image/dashboard-visualization/prayoga.tech.gif",
             link: "https://prayoga-tech-education.vercel.app/"
-        },
-        {
-            title: "Website Profil Institut Darul Falah",
-            type: "Website & CMS",
-            tech: ["Laravel", "Tailwind", "MySQL"],
-            image: "/image/website_sekolah/oke.gif",
-            link: "https://indafa.ac.id/"
         },
         {
             title: "Aplikasi Reading Log SMKN 3 Malang",
@@ -206,13 +224,6 @@ export default function Welcome({ auth, products = [], categories = [], selected
             description: "Aplikasi web untuk mengelola data dengan antarmuka interaktif.",
             tech: ["JavaScript", "Web Storage"],
             image: "/image/Frame-11.png"
-        },
-        {
-            title: "Redesign Website Pondok Pesantren Al-Amin",
-            type: "Figma Prototype",
-            description: "Desain UI/UX aplikasi AI untuk mencocokkan talenta digital Indonesia dengan pasar kerja global.",
-            tech: ["Figma", "UI/UX Design"],
-            image: "/image/Frame-5.png"
         },
         {
             title: "AHES Maps - AR Navigation Mobile",
@@ -715,16 +726,40 @@ export default function Welcome({ auth, products = [], categories = [], selected
                                                     </span>
                                                 ))}
                                             </div>
-                                            {item.link && (
-                                                <a
-                                                    href={item.link}
-                                                    target="_blank"
-                                                    rel="noopener noreferrer"
-                                                    className="text-xs text-indigo-600 font-extrabold hover:underline inline-flex items-center gap-1 pt-1"
-                                                >
-                                                    Kunjungi Demo Live &rarr;
-                                                </a>
-                                            )}
+                                             <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-100">
+                                                {item.link ? (
+                                                    <a
+                                                        href={item.link}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold rounded-xl transition-all shadow-2xs inline-flex items-center gap-1.5"
+                                                    >
+                                                        <span>Lihat Detail Proyek</span>
+                                                        <i className="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                                    </a>
+                                                ) : (
+                                                    <a
+                                                        href={`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(`Halo Prayoga Tech, saya ingin konsultasi & lihat detail proyek: ${item.title}`)}`}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold rounded-xl transition-all shadow-2xs inline-flex items-center gap-1.5"
+                                                    >
+                                                        <span>Lihat Detail Proyek</span>
+                                                        <i className="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                                                    </a>
+                                                )}
+                                                {item.demoLink && (
+                                                    <a
+                                                        href={item.demoLink}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="px-3.5 py-1.5 bg-cyan-600 hover:bg-cyan-700 text-white text-[11px] font-bold rounded-xl transition-all shadow-2xs inline-flex items-center gap-1.5"
+                                                    >
+                                                        <span>Demo Page</span>
+                                                        <i className="fa-solid fa-external-link text-[10px]"></i>
+                                                    </a>
+                                                )}
+                                            </div>
                                         </div>
                                     </div>
                                 </div>

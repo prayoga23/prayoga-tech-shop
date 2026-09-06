@@ -163,15 +163,6 @@ const projects = [
         category: "web",
     },
     {
-        title: "Redesign Website Pondok Pesantren Al-Amin",
-        description: "Redesain website resmi dengan konsep modern dan user-friendly.",
-        image: "/image/Website Ponpes Al - Amin.png",
-        link: "https://www.figma.com/design/PxRkNMCE1OwiSgvdn2hVMN/Website-Pondok-Pesantren-Al---Amin--Copy-?node-id=2215-2&t=NJSyAz03mmCEj4Eo-1",
-        figma: "https://www.figma.com/design/PxRkNMCE1OwiSgvdn2hVMN/Website-Pondok-Pesantren-Al---Amin--Copy-?node-id=2215-2&t=NJSyAz03mmCEj4Eo-1",
-        tags: ["Figma", "UI/UX"],
-        category: "uiux",
-    },
-    {
         title: "AHES Maps - AR Navigation Mobile",
         description: "Aplikasi navigasi AR untuk membantu pengguna menemukan rute haji dengan mudah.",
         image: "/image/Frame-3.png",
