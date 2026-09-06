@@ -52,12 +52,28 @@ const projects = [
         category: "web",
     },
     {
-        title: "Website Institut Agama Islam Darul Falah Bondowoso",
+        title: "Website Universitas Institut Agama Islam Darul Falah Bondowoso",
         description: "Website profil resmi dan Sistem Manajemen Konten (CMS) untuk Universitas Institut Agama Islam Darul Falah Bondowoso.",
         image: "/image/website_sekolah/oke.gif",
-        link: "https://indafa.ac.id/",
-        github: "https://github.com/prayoga23/website-indafa-cms",
-        tags: ["Laravel", "PHP", "CMS"],
+        link: "https://indafa.my.id/",
+        tags: ["Laravel", "PHP", "CMS", "Bootstrap"],
+        category: "web",
+    },
+    {
+        title: "Aplikasi LMS SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon)",
+        description: "Aplikasi Learning Management System (LMS) untuk SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon) dengan fitur manajemen pembelajaran, materi, tugas, dan sistem akun siswa.",
+        image: "/image/website_sekolah/Aplikasi LMS SMA Al - Furqon Driyorejo (Pondok Pesantren Al Furqon).gif",
+        link: "https://lmssmaalfurqon.my.id/login",
+        demoLink: "https://website-lms-sma-al-furqon-for-demo-three.vercel.app/",
+        tags: ["React.JS", "Next.JS", "Firebase Cloud Messaging", "Database Neon Tech"],
+        category: "web",
+    },
+    {
+        title: "Website SMA Al - Furqon Driyorejo",
+        description: "Website profil resmi SMA Al - Furqon Driyorejo dengan informasi sekolah, program pendidikan, berita, dan galeri kegiatan sekolah.",
+        image: "/image/website_sekolah/Website SMA Al - Furqon Driyorejo.gif",
+        link: "https://smaalfurqondriyorejo.sch.id/",
+        tags: ["React Js", "Next Js", "Database Neon Tech"],
         category: "web",
     },
     {
@@ -310,6 +326,16 @@ export default function JasaPembuatan() {
                                                     className="px-3.5 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white text-[11px] font-bold rounded-xl transition-all shadow-2xs"
                                                 >
                                                     Demo Live &rarr;
+                                                </a>
+                                            )}
+                                            {project.demoLink && (
+                                                <a
+                                                    href={project.demoLink}
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    className="px-3.5 py-1.5 bg-cyan-600 hover:bg-cyan-700 text-white text-[11px] font-bold rounded-xl transition-all shadow-2xs"
+                                                >
+                                                    Demo Page &rarr;
                                                 </a>
                                             )}
                                             {project.figma && (
